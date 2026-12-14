@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRAWL AUTO-FARM PRO — DoverenZms</title>
+    <style>
+        :root {
+            --bg: #080510;
+            --card: rgba(24, 15, 42, 0.94);
+            --purple: #a855f7;
+            --neon: #e879f9;
+            --gold: #fbbf24;
+            --green: #10b981;
+            --text: #faf5ff;
+            --muted: #c4b5fd;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.65; padding: 18px; position: relative; overflow-x: hidden; }
+        .watermark-bg {
+            position: fixed; inset: -50%; width: 200%; height: 200%;
+            pointer-events: none; z-index: 0; display: flex; flex-wrap: wrap;
+            justify-content: space-around; align-content: space-around;
+            transform: rotate(-25deg); opacity: 0.15; user-select: none;
+        }
+        .watermark-bg span {
+            font-size: 24px; font-weight: 900; letter-spacing: 3px;
+            background: linear-gradient(90deg, #a855f7, #ec4899);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            padding: 36px 46px; white-space: nowrap;
+        }
+        .container { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+        header {
+            text-align: center; padding: 38px 20px;
+            background: linear-gradient(145deg, rgba(46, 16, 85, 0.96), rgba(14, 7, 26, 0.96));
+            border: 1px solid #9333ea; border-radius: 18px; margin-bottom: 22px;
+            box-shadow: 0 12px 40px rgba(168, 85, 247, 0.3);
+        }
+        .badge {
+            display: inline-block; background: rgba(168, 85, 247, 0.2); color: #f0abfc;
+            border: 1px solid var(--purple); padding: 5px 16px; border-radius: 20px;
+            font-size: 13px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 12px;
+        }
+        h1 { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
+        h1 span { color: var(--neon); }
+        header p { color: #e9d5ff; font-size: 15px; }
+        .card { background: var(--card); border: 1px solid #3b2266; border-radius: 16px; padding: 22px; margin-bottom: 18px; backdrop-filter: blur(6px); }
+        .step-num { color: var(--neon); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        h2 { font-size: 20px; margin-bottom: 14px; color: #fff; }
+        ul, ol { padding-left: 20px; margin-bottom: 12px; }
+        li { margin-bottom: 10px; color: #f3e8ff; font-size: 15px; }
+        strong { color: #fff; }
+        .ui-mock { background: #10091f; border: 1px solid #4c2889; border-radius: 12px; padding: 14px; margin: 12px 0 16px; }
+        .ui-mock-title { font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 1px; margin-bottom: 10px; }
+        .ui-row { display: flex; justify-content: space-between; align-items: center; background: #1b1033; padding: 10px 14px; border-radius: 8px; margin-bottom: 8px; border: 1px solid #351d63; gap: 10px; }
+        .ui-row:last-child { margin-bottom: 0; }
+        .ui-row span { font-size: 14px; font-weight: 600; color: #faf5ff; }
+        .ui-row small { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+        .val-purp { background: rgba(168, 85, 247, 0.22); color: #f0abfc; border: 1px solid #c084fc; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+        .val-green { background: rgba(16, 185, 129, 0.18); color: var(--green); border: 1px solid var(--green); padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+        .warn { background: rgba(251, 191, 36, 0.12); border: 1px solid rgba(251, 191, 36, 0.4); padding: 15px; border-radius: 12px; font-size: 14px; color: #fef08a; margin-top: 14px; }
+        footer { text-align: center; padding: 24px 16px; color: var(--muted); font-size: 14px; }
+        footer b { color: var(--neon); font-size: 16px; }
+    </style>
+</head>
+<body>
+<div class="watermark-bg" id="wm"></div>
+
+<div class="container">
+    <header>
+        <div class="badge" id="header-badge">AUTO-FARM VIP • DoverenZms</div>
+        <h1>BRAWL STARS: <span>АФК ФАРМ МАСТЕРСТВА И КУБКОВ</span></h1>
+        <p>Полностью безопасная настройка авто-фарма без читов и риска бана от <b>DoverenZms</b></p>
+    </header>
+
+    <div class="card">
+        <div class="step-num">Этап 01 • Установка и Режим</div>
+        <h2>Подготовка к запуску без кика за АФК</h2>
+        <ol>
+            <li>Скачай в Google Play бесплатный кликер <strong>Auto Clicker — Automatic Tap</strong> (с желтой иконкой руки от True Developers Studio).</li>
+            <li>Запусти кликер, выбери <strong>«Режим нескольких целей» (Multi-target mode)</strong> и выдай разрешение поверх других окон.</li>
+            <li>В Brawl Stars выбери режим <strong>Столкновение (Одиночное)</strong> или <strong>Броулбол</strong> и возьми бойца с высоким здоровьем или дальним авто-аимом (Эль Примо, Фрэнк, Джекки, Эдгар или Шелли).</li>
+        </ol>
+    </div>
+
+    <div class="card">
+        <div class="step-num">Этап 02 • Схема расстановки точек (Anti-AFK)</div>
+        <h2>Куда поставить кнопки на экране (4 точки)</h2>
+        <p style="font-size:14px; color:#e9d5ff; margin-bottom:10px;">Нажми зеленый <strong>«+»</strong> на панели кликера 3 раза и добавь 1 свайп (зажать «+»), расставив их строго по схеме ниже:</p>
+        
+        <div class="ui-mock">
+            <div class="ui-mock-title">👾 Схема: Точки и тайминги автокликера</div>
+            <div class="ui-row">
+                <div><span>Точка №1 — Кнопка «ИГРАТЬ» / «ВЫЙТИ»</span><small>В правом нижнем углу экрана (запускает катку и выходит после боя)</small></div>
+                <div class="val-purp">Интервал: 2 сек</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Свайп №2 — Левый джойстик движения</span><small>Потянуть вверх-вправо (чтобы игра не считала тебя АФК и не кикала)</small></div>
+                <div class="val-green">Длит-ть: 800 мс</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Точка №3 — Красная кнопка Атаки (Авто-аим)</span><small>В правом нижнем углу (наносит урон, чтобы засчитало мастерство!)</small></div>
+                <div class="val-purp">Интервал: 1.5 сек</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Точка №4 — Кнопка «ПРОДОЛЖИТЬ» (Окно наград)</span><small>По центру снизу (закрывает экран с кубками и жетонами)</small></div>
+                <div class="val-purp">Интервал: 2 сек</div>
+            </div>
+        </div>
+    </div>
+        <div class="card">
+        <div class="step-num">Этап 03 • Секреты максимального фарма</div>
+        <h2>Как оставить телефон на всю ночь без сбоев</h2>
+        <ul>
+            <li><strong>Важно для получения очков Мастерства:</strong> В Brawl Stars очки мастерства дают только если ты нанёс урон или сделал килл. Поэтому <strong>Точка №3 (Авто-атака)</strong> обязательна — в Броулболе или ШД бот сам набивает урон по ближайшим врагам!</li>
+            <li><strong>Чтобы экран не погас:</strong> Зайди в Настройки телефона → Экран → Спящий режим → поставь <strong>«Никогда»</strong> (или 30 минут).</li>
+            <li><strong>Защита от сбоя (Анти-залипание):</strong> Нажми на шестеренку на панели кликера и выстави <strong>«Количество циклов: Бесконечно»</strong>, а случайную задержку (Anti-detection) включи на <strong>100–200 мс</strong> — тогда клики будут выглядеть как нажатия живого человека.</li>
+        </ul>
+        <div class="warn">🛡️ <b>100% Без бана:</b> В отличие от модов и взломанных клиентов (Null's / чит-ботов), обычный автокликер не лезет в файлы игры, поэтому Supercell не банит за него аккаунты!</div>
+    </div>
+
+    <footer>
+        Закрытый VIP-гайд магазина <b>DoverenZms</b> (FunPay).<br>
+        Спасибо за покупку! Не забудь подтвердить заказ и оставить 5 ⭐
+    </footer>
+</div>
+
+<div id="lock-screen" style="position:fixed;inset:0;background:#080510;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;">
+    <div style="background:#180f2a;border:1px solid #a855f7;border-radius:18px;padding:28px;max-width:400px;width:100%;text-align:center;box-shadow:0 0 45px rgba(168,85,247,0.3);">
+        <div style="font-size:34px;margin-bottom:10px;">🔮</div>
+        <h2 style="color:#fff;margin-bottom:8px;font-size:20px;">ДОСТУП ПО КЛЮЧУ</h2>
+        <p style="color:#c4b5fd;font-size:14px;margin-bottom:18px;">Введите персональный ключ из автовыдачи <b>DoverenZms</b> на FunPay:</p>
+        <input id="key-input" type="text" placeholder="Например: FARM-4821" style="width:100%;padding:12px;border-radius:10px;border:1px solid #6b21a8;background:#080510;color:#fff;font-size:16px;text-align:center;margin-bottom:12px;text-transform:uppercase;">
+        <button onclick="checkKey()" style="width:100%;padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,#9333ea,#c084fc);color:#fff;font-weight:900;font-size:15px;cursor:pointer;">ОТКРЫТЬ АВТО-ФАРМ 💜</button>
+        <p id="err-msg" style="color:#f43f5e;font-size:13px;margin-top:10px;display:none;">❌ Неверный ключ! Скопируйте ключ из чата FunPay.</p>
+    </div>
+</div>
+
+<script>
+    const wm = document.getElementById('wm');
+    function fillWm(keyText) {
+        wm.innerHTML = '';
+        for (let i = 0; i < 60; i++) {
+            const span = document.createElement('span');
+            span.textContent = keyText ? `DoverenZms • ${keyText}` : 'FUNPAY • DoverenZms';
+            wm.appendChild(span);
+        }
+    }
+    fillWm('');
+
+    function checkKey() {
+        const val = document.getElementById('key-input').value.trim().toUpperCase();
+        if (/^FARM-\d{4}$/.test(val)) {
+            document.getElementById('lock-screen').style.display = 'none';
+            document.getElementById('header-badge').textContent = `КЛЮЧ: ${val} • DoverenZms`;
+            fillWm(val);
+        } else {
+            document.getElementById('err-msg').style.display = 'block';
+        }
+    }
+</script>
+</body>
+</html>
